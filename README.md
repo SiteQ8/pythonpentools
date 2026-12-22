@@ -23,10 +23,11 @@ They are for learning, and for sites you own or have written permission to test.
 ## Before you run them
 
 - Both need Python 3 and the `requests` package: `pip3 install requests`.
-- `inforecon.py` takes the name of the site without `https://`, although its help line says `<url>`.
+- `inforecon.py` takes the name of the site, such as `example.com`. When the site does not answer, or its certificate is not valid, it says so and stops.
 - `inforecon.py` sends the IP address to ipinfo.io. The answer is the place of the network that holds the address, which can be a hosting company in another country.
 - `discover_subdomains.py` needs a list that is not in this repository: a file named `subdomains-1000.txt` in the folder you run it from, with one name on each line.
-- Neither script sets a time limit, so a host that accepts the connection and never answers holds it up.
+- Neither waits for long: `inforecon.py` gives a site ten seconds, and `discover_subdomains.py` passes over a name that has not answered in five.
+- `python3 tests/test_scripts.py` tries both scripts with made-up answers, without asking any site.
 
 <!-- about -->
 ## The author and the book
