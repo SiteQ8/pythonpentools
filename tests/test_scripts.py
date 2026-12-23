@@ -82,6 +82,16 @@ class DiscoverSubdomains(unittest.TestCase):
         self.assertEqual(out.split(), ["Valid", "domain:", "http://www.lab.example"])
         self.assertEqual(limits, [5, 5, 5])
 
+    def test_says_what_is_missing(self):
+        here = os.getcwd()
+        with tempfile.TemporaryDirectory() as folder:
+            os.chdir(folder)
+            try:
+                self.assertIn("discover_subdomains.py <domain", run("discover_subdomains.py", web={})[1])
+                self.assertIn("subdomains-1000.txt", run("discover_subdomains.py", "lab.example", web={})[1])
+            finally:
+                os.chdir(here)
+
 
 if __name__ == "__main__":
     unittest.main(warnings="ignore")
