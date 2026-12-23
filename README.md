@@ -1,15 +1,14 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="about/logo-dark.svg">
-    <img src="about/logo.svg" height="84" alt="Python Pentools">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="about/mark.svg" width="36" height="36" alt="" align="center"> Python Pentools
 
-# Python Pentools
+<!-- film -->
+![Ten seconds of Python Pentools: the first script prints the headers, the address and the country of an invented shop, and the second finds four of twelve names](about/flow.gif)
 
-Two small Python scripts for the first step of a test, which is to find out what a site shows to anyone who asks.
+The first things to learn about a site before testing it.
+
+**[How it works](https://github.3li.info/pythonpentools/)** | [بالعربية](#بالعربية)
+<!-- /film -->
+
+Two small Python scripts that find out what a site shows to anyone who asks.
 
 They are for learning, and for sites you own or have written permission to test. Testing a system without permission is a crime in Kuwait and across the Gulf, whatever the intention.
 
@@ -30,35 +29,31 @@ They are for learning, and for sites you own or have written permission to test.
 - `python3 tests/test_scripts.py` tries both scripts with made-up answers, without asking any site.
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Python Pentools is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+Chapter 8 of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), starts from the country of an address when data has to stay inside the state. Chapter 9 looks at what a server says about itself in its headers.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When browsers adopt a new security header, the script is run on a site that sends it, and what it prints becomes the example in the chapter on applications. It adds:
-
-- The country a site’s address belongs to, the first question when the rules ask for data to stay inside the state (chapter 8, Network and Cloud Security, Residency and Sovereignty)
-- What a server says about itself in its response headers, such as the name of its software, before any testing starts (chapter 9, Application Security and Open Banking)
+Python Pentools is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## بالعربية
 
-<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<!-- film-ar -->
+أول ما تجمعه عن الموقع قبل اختباره.
 
-&rlm;Python Pentools برنامجان صغيران بلغة بايثون لأول خطوة في الاختبار، وهي معرفة ما يظهره الموقع لكل من يسأل: عنوانه وأسماؤه الفرعية وترويسات استجابته.
+**[شرحها](https://github.3li.info/pythonpentools/ar/)**
+<!-- /film-ar -->
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+يبدأ الفصل العاشر من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) من بلد العنوان حين يجب أن تبقى البيانات داخل الدولة، ويقرأ الفصل التاسع ما يقوله الخادم عن نفسه في ترويساته.
 
-حين تعتمد المتصفحات ترويسة أمنية جديدة يجرب البرنامج على موقع يرسلها، ويصير ما يطبعه مثالا في فصل التطبيقات.
-
-- ما يقوله الخادم عن نفسه في ترويسات الاستجابة، كاسم برنامجه، قبل أن يبدأ أي اختبار (الفصل 9، أمن التطبيقات والتطوير الآمن)
-- البلد الذي يتبعه عنوان الموقع، وهو أول سؤال حين تشترط القواعد بقاء البيانات داخل الدولة (الفصل 10، أمن الحوسبة السحابية)
+&rlm;Python Pentools من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 
